@@ -33,7 +33,7 @@ RUN apt-get update \
 ENV PLAYWRIGHT_BROWSERS_PATH=/opt/devcontainer-mcp/playwright-browsers
 RUN npm install --global --prefix /opt/devcontainer-mcp/npm \
     --cache /tmp/devcontainer-mcp-npm-cache --no-audit --no-fund \
-    @modelcontextprotocol/server-filesystem@2.0.1 \
+    @modelcontextprotocol/server-filesystem@2.2.0 \
     @playwright/mcp@0.0.83 \
     playwright@1.64.0-alpha-1790635538000 \
     podman-mcp-server@0.0.15 \
